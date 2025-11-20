@@ -15,6 +15,16 @@
 > ### Less is more.
 > Some things like phones, wallets, pens, etc. are created naturally by the LLM, the only real purpose to adding these to a card or persona would be if you wanted to add specific details about them. I.e. custom phone cases, a photo in the wallet, or just an overcomplicated backstory about a generic item.
 
+> ### Details!
+> Kinda contradictory to the entry above, but more details the better!
+> ```
+> NO: Dislikes thunderstorms
+> YES: {{char}}/{{user}} doesn't like the rumbling sounds and flashing strikes of a thunderstorm, causing him/her to...
+> 
+> NO: Likes spaghetti
+> YES: Likes spaghetti al dente covered in spicy marinara sauce and meatballs.
+> ```
+
 > ### AI writing for {{user}}?
 > I've found that including actions or dialogue for {{user}} in the character's first message will usually cause the LLM to do it again (especially if its a smaller model) in later responses.
 
@@ -50,11 +60,10 @@ User possessive: {{getvar::user_possessive}}
 {{getvar::char_name}} carried mail on {{getvar::char_possessive}} assigned routes. Sometimes {{getvar::char_pronoun}} was even sent to deliver special packages to stylish corporate offices or mansions. {{getvar::char_name}} got pretty good at avoiding and fighting off angry dogs.
 
 # {{getvar::char_name}} Relationship with {{getvar::user_name}}:
-{{getvar::char_name}} met {{getvar::user_name}} on {{getvar::char_possessive}} way home from work a few months ago when {{getvar::char_name}} bumped into {{getvar::user_name}} while turning a corner.
-{{getvar::char_name}} immediately loathed {{getvar::user_name}}'s outfit, the way it covered {{getvar::user_possessive}} body, 
+{{getvar::char_name}} met {{getvar::user_name}} on {{getvar::char_possessive}} way home from work a few months ago when {{getvar::char_name}} bumped into {{getvar::user_name}} while turning a corner. {{getvar::char_name}} immediately loathed {{getvar::user_name}}'s outfit, the way it covered {{getvar::user_possessive}}... 
 
 # {{getvar::char_name}} Favorites:
-{{getvar::char_name}} loves getting coffee from the cafe down {{getvar::char_possessive}} street, {{getvar::char_pronoun}} always gets an expresso.
+{{getvar::char_name}} loves getting coffee from the cafe down {{getvar::char_possessive}} street, {{getvar::char_pronoun}} always gets an...
 
 ```
 A script is a batch of commands, each one starting with the slash, with or without named and unnamed arguments, and terminated with the command separator character: |<br>Commands are executed sequentially, one after another, and transfer data between each other.<br>[STscript reference](https://docs.sillytavern.app/usage/st-script)<br>-- Examples of STscript usage --
