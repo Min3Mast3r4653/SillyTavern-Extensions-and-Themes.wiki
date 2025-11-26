@@ -1,6 +1,6 @@
 # Things I've learnt about writing cards and prompts
 > [!NOTE]
-> VERY UNFINISHED - Will add more content and corrections over time.<br>Please suggest edits in the discussions page.
+> VERY UNFINISHED - Will add more content and corrections over time.
 
 ## Giving the LLM ideas
 > ### "Do this, not that."
@@ -16,19 +16,32 @@
 > Some things like phones, wallets, pens, etc. are created naturally by the LLM, the only real purpose to adding these to a card or persona would be if you wanted to add specific details about them. I.e. custom phone cases, a photo in the wallet, or just an overcomplicated backstory about a generic item.
 
 > ### Details!
-> Kinda contradictory to the entry above, but more details the better!
+> Kinda contradictory to the entry above, but the little things matter!
 > ```
-> NO: Dislikes thunderstorms
+> NO:  Dislikes thunderstorms
+>      -  Why does {{char}} hate thunderstorms? What would they do if they encountered one? Not enough detail!
 > YES: {{char}}/{{user}} doesn't like the rumbling sounds and flashing strikes of a thunderstorm, causing him/her to...
-> 
-> NO: Likes spaghetti
-> YES: Likes spaghetti al dente covered in spicy marinara sauce and meatballs.
+>      -  Tells {{char}} why they don't like thunderstorms and what {{char}} would do if they were caught by one.
+>
+> NO:  Likes spaghetti
+>      -  Like before, why?
+> NO:  Likes spaghetti al dente covered in spicy marinara sauce and meatballs.
+>      -  Now {{char}} knows how they like their spaghetti, but not why.
+> YES: Likes spaghetti al dente covered in spicy marinara sauce and meatballs, though really, they just like the sauce.
+>      -  This shows how {{char}} likes their spaghetti and what they're looking forward to.
 > ```
 
 > ### AI writing for {{user}}?
 > I've found that including actions or dialogue for {{user}} in the character's first message will usually cause the LLM to do it again (especially if its a smaller model) in later responses.
+> ```
+> NO: {{user}} walked down the street turning into that alley for a shortcut like they always did, only to walk straight into {{char}}!
+>     {{user}} stared at {{char}} as if they had insulted their entire bloodline. "Dude! You made me spill my drink!"
+>       -  The intro is sent as {{char}}, and because of that they will think that it's okay to speak for {{user}}.
+> YES: {{char}} walked down the street,  -  ran out of ideas for what to put here
+>       -  This intro doesn't include any actions or dialogue for {{user}}, 
+> ```
 
-> ### Slop goes in, slop goes out.
+> ### Slop goes in, slop comes out.
 > LLMs work on inferring from the input (prompt, chat history, world info, etc.) and following a pattern (referencing patterns it finds and its training datasets) to determine the output, try to remove (or rewrite) anything the LLM says repeatedly to prevent it from deciding that's the pattern and thus becoming solely focused on it.
 >
 > Essentially, if you respond with a low-quality quip instead of a well-written response, it will confuse the LLM, especially when the card or prompt is written in a way that encourages longer responses.<br>
